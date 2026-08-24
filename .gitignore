@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jeux de données et exports produits localement
+demo_data/
+*.mf4
+*.mdf
+*.mdf4
+*.dat
+*.png
+*.pdf
+*.svg
+!docs/*.png

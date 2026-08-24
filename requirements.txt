@@ -1,0 +1,10 @@
+# Analyse de corrélation des mesures de couple sur arbres de transmission
+# Installation : pip install -r requirements.txt
+#            ou : pip install pyqt5 asammdf matplotlib pandas scipy
+
+PyQt5>=5.15
+asammdf>=7.0        # lecture des fichiers .mf4 / .mdf / .dat
+matplotlib>=3.5
+pandas>=1.3
+scipy>=1.7
+numpy>=1.21
